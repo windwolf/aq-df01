@@ -1,0 +1,4 @@
+[submodule "sw/libs/wibotlib4arm"]
+	path = sw/libs/wibotlib4arm
+	url = https://github.com/windwolf/wibotlib4arm
+	branch = main

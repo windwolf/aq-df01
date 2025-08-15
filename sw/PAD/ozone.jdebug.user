@@ -1,0 +1,34 @@
+
+
+OpenDocument="tx_thread_schedule.S", FilePath="E:/wibot/project/aq/AQ-DF01/sw/PAD/cubemx/Middlewares/ST/threadx/ports/cortex_m4/gnu/src/tx_thread_schedule.S", Line=252
+OpenDocument="main.c", FilePath="E:/wibot/project/aq/AQ-DF01/sw/PAD/cubemx/Core/Src/main.c", Line=60
+OpenDocument="wait-handler.cpp", FilePath="E:/wibot/project/aq/AQ-DF01/sw/PAD/libs/wibotlib4arm/src/base/wait-handler.cpp", Line=98
+OpenDocument="hal-uart.cpp", FilePath="E:/wibot/project/aq/AQ-DF01/sw/PAD/libs/wibotlib4arm/src/chip/STM32/hal-uart.cpp", Line=21
+OpenDocument="circular-buffer.cpp", FilePath="E:/wibot/project/aq/AQ-DF01/sw/PAD/libs/wibotlib4arm/src/base/circular-buffer.cpp", Line=61
+OpenDocument="message-parser.cpp", FilePath="E:/wibot/project/aq/AQ-DF01/sw/PAD/libs/wibotlib4arm/src/comm/message-parser.cpp", Line=56
+OpenDocument="message-stream.cpp", FilePath="E:/wibot/project/aq/AQ-DF01/sw/PAD/libs/wibotlib4arm/src/comm/message-stream.cpp", Line=0
+OpenDocument="os-port.cpp", FilePath="E:/wibot/project/aq/AQ-DF01/sw/PAD/libs/wibotlib4arm/src/os/threadx/os-port.cpp", Line=0
+OpenDocument="Executor.cpp", FilePath="E:/wibot/project/aq/AQ-DF01/sw/PAD/App/Executor.cpp", Line=68
+OpenDocument="CommandRx.cpp", FilePath="E:/wibot/project/aq/AQ-DF01/sw/CTRL/App/CommandRx.cpp", Line=27
+OpenDocument="startup_stm32g431xx.s", FilePath="E:/wibot/project/aq/AQ-DF01/sw/PAD/cubemx/AQ-DF01-PAD/startup_stm32g431xx.s", Line=53
+OpenToolbar="Debug", Floating=0, x=0, y=0
+OpenWindow="Call Stack", DockArea=BOTTOM, x=1, y=0, w=316, h=323, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Registers 1", DockArea=RIGHT, x=0, y=1, w=515, h=357, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, FilteredItems=[], RefreshRate=1
+OpenWindow="Source Files", DockArea=LEFT, x=0, y=0, w=289, h=585, TabPos=0, TopOfStack=0, FilterBarShown=1, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Disassembly", DockArea=RIGHT, x=0, y=0, w=515, h=243, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Memory 1", DockArea=BOTTOM, x=3, y=0, w=482, h=307, TabPos=1, TopOfStack=1, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, EditorAddress=0x20003D5C
+OpenWindow="Global Data", DockArea=BOTTOM, x=3, y=0, w=482, h=307, TabPos=0, TopOfStack=0, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Local Data", DockArea=BOTTOM, x=2, y=0, w=341, h=323, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Functions", DockArea=LEFT, x=0, y=0, w=289, h=585, TabPos=1, TopOfStack=1, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Terminal", DockArea=BOTTOM, x=0, y=0, w=778, h=307, TabPos=0, TopOfStack=1, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Console", DockArea=BOTTOM, x=0, y=0, w=778, h=307, TabPos=1, TopOfStack=0, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+SmartViewPlugin="", Page="", Toolbar="Hidden", Window="SmartView 1"
+TableHeader="Global Data", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Location";"Size";"Type";"Access";"Scope"], ColWidths=[191;142;86;61;100;27;100]
+TableHeader="Source Files", SortCol="File", SortOrder="ASCENDING", VisibleCols=["File";"Status";"Size";"#Insts";"Path"], ColWidths=[261;100;100;100;847]
+TableHeader="Local Data", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Location";"Size";"Type";"Access";"Scope"], ColWidths=[242;197;100;59;166;27;100]
+TableHeader="Call Stack", SortCol="Function", SortOrder="ASCENDING", VisibleCols=["Function";"Stack Frame";"Source";"PC";"Return Address";"Stack Used"], ColWidths=[231;126;182;100;190;100]
+TableHeader="Power Sampling", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time";"Ch 0"], ColWidths=[100;100;100]
+TableHeader="Registers 1", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Description";"Auto"], ColWidths=[181;113;331;100]
+TableHeader="RegisterSelectionDialog", SortCol="None", SortOrder="ASCENDING", VisibleCols=[], ColWidths=[]
+TableHeader="TargetExceptionDialog", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Address";"Description"], ColWidths=[200;100;100;372]
+TableHeader="Functions", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Address";"Size";"#Insts";"Class";"Source"], ColWidths=[1421;100;100;100;217;602]

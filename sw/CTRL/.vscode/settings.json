@@ -1,0 +1,9 @@
+{
+    "elf-lens.filePath": "cmake-build-debug/AQ-DCD24.elf",
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    "files.associations": {
+        "*.lds": "linkerscript",
+        "array": "cpp",
+        "initializer_list": "cpp"
+    },
+}
